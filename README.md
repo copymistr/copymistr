@@ -149,7 +149,7 @@ Ano — 5 generování zdarma bez nutnosti zadávat platební kartu.
 
 - **Web:** [www.copymistr.cz](https://www.copymistr.cz)
 - **Email:** info@copymistr.cz
-- **Medium:** [CopyMistr.cz na Medium](https://medium.com/@info_32224)
+- **Medium:** [CopyMistr.cz na Medium](https://medium.com/@copymistr)
 
 ---
 
